@@ -38,6 +38,7 @@
       <a href="#skills" class="nav__link">矩阵</a>
       <a href="#projects" class="nav__link">作品</a>
       <a href="#game" class="nav__link">游乐场</a>
+      <a href="#solar" class="nav__link">太阳系</a>
       <a href="#contact" class="nav__link">通讯</a>
     </nav>
     <button class="nav__toggle" id="navToggle" aria-label="打开菜单">
@@ -242,10 +243,52 @@
       </div>
     </section>
 
+    <!-- Solar System -->
+    <section class="section" id="solar">
+      <div class="section__head reveal">
+        <p class="section__index">05 / 太阳系游乐场</p>
+        <h2 class="section__title">太阳系 <span class="grad-text">游乐场</span></h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="solar glass reveal" id="solarCard">
+        <div class="solar__bar">
+          <button class="solar__btn" id="solarPause" aria-label="暂停/继续" title="暂停 / 继续">⏸</button>
+          <label class="solar__speed">
+            <span class="solar__speed-label">时间流速</span>
+            <input type="range" id="solarSpeed" min="0" max="60" value="8" />
+            <span class="solar__speed-val" id="solarSpeedVal">×8</span>
+          </label>
+          <div class="solar__modes" id="solarModes">
+            <button class="solar__mode is-active" data-mode="schematic" title="按美观比例显示">示意</button>
+            <button class="solar__mode" data-mode="real" title="按真实相对大小显示">真实大小</button>
+          </div>
+          <button class="solar__btn" id="solarReset" aria-label="回到全览" title="回到全览">⌂</button>
+        </div>
+        <div class="solar__stage">
+          <canvas id="solarCanvas"></canvas>
+          <div class="solar__hint">🖱 拖拽平移 · 滚轮缩放 · 点击星球查看资料 · Shift + 拖拽发射彗星 · 双击空处随机彗星</div>
+        </div>
+        <aside class="solar__info is-hidden" id="solarInfo">
+          <button class="solar__info-close" id="solarInfoClose" aria-label="关闭">✕</button>
+          <h3 class="solar__info-name" id="siName">太阳</h3>
+          <p class="solar__info-en" id="siEn">SUN</p>
+          <dl class="solar__info-grid">
+            <div><dt>直径</dt><dd id="siDia">—</dd></div>
+            <div><dt>公转周期</dt><dd id="siYear">—</dd></div>
+            <div><dt>自转周期</dt><dd id="siDay">—</dd></div>
+            <div><dt>卫星数量</dt><dd id="siMoon">—</dd></div>
+            <div><dt>表面温度</dt><dd id="siTemp">—</dd></div>
+            <div><dt>距太阳</dt><dd id="siDist">—</dd></div>
+          </dl>
+          <p class="solar__info-fact" id="siFact"></p>
+        </aside>
+      </div>
+    </section>
+
     <!-- Contact -->
     <section class="section" id="contact">
       <div class="section__head reveal">
-        <p class="section__index">05 / 星际通讯</p>
+        <p class="section__index">06 / 星际通讯</p>
         <h2 class="section__title">星际 <span class="grad-text">通讯</span></h2>
         <div class="section__line"></div>
       </div>
@@ -268,7 +311,7 @@
 
   <footer class="footer">
     <p>© <span id="year"></span> 林星野 · 在星辰之间书写代码</p>
-    <p class="footer__note">甩动鼠标散射星辰 · 长按吸星成黑洞 · 双击超新星 · 键盘 ↑↑↓↓←→←→BA 有彩蛋</p>
+    <p class="footer__note">甩动鼠标散射星辰 · 长按吸星成黑洞 · 双击超新星 · 太阳系游乐场可发射彗星 · 键盘 ↑↑↓↓←→←→BA 有彩蛋</p>
   </footer>
 
   <script src="script.js"></script>
