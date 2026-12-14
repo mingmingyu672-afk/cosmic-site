@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="林星野 · 全栈工程师 / 数字创作者 —— 个人宇宙科技风网站" />
+  <title>林星野 · 个人宇宙站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 星空粒子画布 -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- 星云光晕 -->
+  <div class="nebula nebula-1" aria-hidden="true"></div>
+  <div class="nebula nebula-2" aria-hidden="true"></div>
+  <div class="nebula nebula-3" aria-hidden="true"></div>
+
+  <!-- 自定义光标 -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- 进度条 -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- 导航 -->
+  <header class="nav">
+    <a href="#hero" class="nav__logo">
+      <span class="nav__logo-mark">◈</span>
+      <span>LYX</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#hero" class="nav__link is-active">首页</a>
+      <a href="#about" class="nav__link">关于</a>
+      <a href="#skills" class="nav__link">能力</a>
+      <a href="#projects" class="nav__link">作品</a>
+      <a href="#contact" class="nav__link">联系</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal">// 探索未知 · 创造未来</p>
+          <h1 class="hero__title reveal">
+            我是 <span class="grad-text">林星野</span>
+          </h1>
+          <div class="hero__role reveal">
+            <span class="hero__role-prefix">&gt;_</span>
+            <span id="typewriter"></span><span class="caret">|</span>
+          </div>
+          <p class="hero__desc reveal">
+            全栈工程师 & 数字创作者，专注于构建沉浸式的 Web 体验、
+            高性能应用与人工智能驱动的产品。我穿梭于代码与星辰之间，
+            把复杂的问题折叠成优雅的解决方案。
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#projects" class="btn btn--primary">
+              <span>查看作品</span>
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 4l-1.4 1.4 5.6 5.6H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">
+              <span>联系我</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="orbit">
+            <div class="orbit__ring orbit__ring--1"></div>
+            <div class="orbit__ring orbit__ring--2"></div>
+            <div class="orbit__ring orbit__ring--3"></div>
+            <div class="orbit__core">
+              <span class="orbit__core-text">LYX</span>
+            </div>
+            <div class="orbit__dot orbit__dot--1"></div>
+            <div class="orbit__dot orbit__dot--2"></div>
+            <div class="orbit__dot orbit__dot--3"></div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="向下滚动">
+        <span class="hero__scroll-wheel"></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <p class="section__index">01 / 关于</p>
+        <h2 class="section__title">关于 <span class="grad-text">我</span></h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="about">
+        <div class="about__card glass reveal">
+          <div class="about__avatar">林</div>
+          <div class="about__meta">
+            <h3>林星野</h3>
+            <p>全栈工程师 · 数字创作者</p>
+            <p class="about__loc">📍 上海 · 远程</p>
+          </div>
+          <p class="about__text">
+            六年来，我持续在「设计 × 工程」的交界处工作：既能写出毫秒级响应的后端服务，
+            也执着于每一像素的前端质感。我相信技术不该冰冷，它应当像星空一样，
+            在精密的结构里透出温度与诗意。
+          </p>
+          <a href="#contact" class="text-link">开始一段对话 →</a>
+        </div>
+        <div class="about__stats">
+          <div class="stat glass reveal">
+            <span class="stat__num" data-count="6">0</span>
+            <span class="stat__label">年经验</span>
+          </div>
+          <div class="stat glass reveal">
+            <span class="stat__num" data-count="48">0</span>
+            <span class="stat__label">交付项目</span>
+          </div>
+          <div class="stat glass reveal">
+            <span class="stat__num" data-count="20">0</span>
+            <span class="stat__label">合作客户</span>
+          </div>
+          <div class="stat glass reveal">
+            <span class="stat__num" data-count="99">0</span>
+            <span class="stat__label">% 满意度</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="section__head reveal">
+        <p class="section__index">02 / 能力</p>
+        <h2 class="section__title">技术 <span class="grad-text">栈</span></h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="skills">
+        <div class="skill glass reveal">
+          <div class="skill__icon">⌘</div>
+          <h3>前端工程</h3>
+          <p>React · Vue · TypeScript · Next.js · Three.js · 动效与可视化</p>
+        </div>
+        <div class="skill glass reveal">
+          <div class="skill__icon">◈</div>
+          <h3>后端 & 云</h3>
+          <p>Node.js · Go · Python · PostgreSQL · Redis · AWS / 容器化</p>
+        </div>
+        <div class="skill glass reveal">
+          <div class="skill__icon">✦</div>
+          <h3>AI 应用</h3>
+          <p>LLM 应用开发 · RAG · 向量检索 · 智能体工作流 · 提示工程</p>
+        </div>
+        <div class="skill glass reveal">
+          <div class="skill__icon">◎</div>
+          <h3>设计系统</h3>
+          <p>Figma · 设计规范 · 交互原型 · 动效设计 · 品牌视觉</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <p class="section__index">03 / 作品</p>
+        <h2 class="section__title">精选 <span class="grad-text">项目</span></h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="projects">
+        <article class="project glass reveal">
+          <div class="project__thumb project__thumb--1">
+            <span class="project__tag">Web · AI</span>
+          </div>
+          <div class="project__body">
+            <h3>星图 · 智能知识宇宙</h3>
+            <p>基于 RAG 与向量检索的个人知识管理平台，将零散笔记映射为可视化星系。</p>
+            <div class="project__meta">
+              <span>Next.js</span><span>LangChain</span><span>Pinecone</span>
+            </div>
+            <a href="#" class="text-link">查看案例 ↗</a>
+          </div>
+        </article>
+        <article class="project glass reveal">
+          <div class="project__thumb project__thumb--2">
+            <span class="project__tag">3D · 交互</span>
+          </div>
+          <div class="project__body">
+            <h3>轨道 · 沉浸式品牌官网</h3>
+            <p>使用 Three.js 与 GSAP 打造的沉浸式品牌叙事网站，流畅滚动如穿越星云。</p>
+            <div class="project__meta">
+              <span>Three.js</span><span>GSAP</span><span>Vite</span>
+            </div>
+            <a href="#" class="text-link">查看案例 ↗</a>
+          </div>
+        </article>
+        <article class="project glass reveal">
+          <div class="project__thumb project__thumb--3">
+            <span class="project__tag">全栈 · 产品</span>
+          </div>
+          <div class="project__body">
+            <h3>脉冲 · 实时协作面板</h3>
+            <p>高并发实时数据看板，支持多人协同编辑与毫秒级推送，服务 10w+ 用户。</p>
+            <div class="project__meta">
+              <span>Go</span><span>WebSocket</span><span>Redis</span>
+            </div>
+            <a href="#" class="text-link">查看案例 ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="section__head reveal">
+        <p class="section__index">04 / 联系</p>
+        <h2 class="section__title">建立 <span class="grad-text">连接</span></h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="contact glass reveal">
+        <p class="contact__lead">
+          有一个想法，或只是打个招呼？<br />我的收件箱永远为有趣的灵魂敞开。
+        </p>
+        <a href="mailto:hello@linxingye.dev" class="btn btn--primary contact__btn">
+          <span>hello@linxingye.dev</span>
+        </a>
+        <div class="contact__social">
+          <a href="#" class="contact__icon" aria-label="GitHub">GH</a>
+          <a href="#" class="contact__icon" aria-label="X">X</a>
+          <a href="#" class="contact__icon" aria-label="Bilibili">B</a>
+          <a href="#" class="contact__icon" aria-label="微信">WX</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> 林星野 · 在星辰之间书写代码</p>
+    <p class="footer__note">Designed & Built with ✦ in the Cosmos</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
