@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="林星野 · 全栈工程师 / 数字创作者 —— 个人宇宙科技风网站" />
+  <meta name="description" content="林星野 · 个人宇宙游乐场 —— 吸星 / 超新星 / 星际收集者" />
   <title>林星野 · 个人宇宙站</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,10 +34,11 @@
     </a>
     <nav class="nav__links" id="navLinks">
       <a href="#hero" class="nav__link is-active">首页</a>
-      <a href="#about" class="nav__link">关于</a>
-      <a href="#skills" class="nav__link">能力</a>
+      <a href="#about" class="nav__link">档案</a>
+      <a href="#skills" class="nav__link">矩阵</a>
       <a href="#projects" class="nav__link">作品</a>
-      <a href="#contact" class="nav__link">联系</a>
+      <a href="#game" class="nav__link">游乐场</a>
+      <a href="#contact" class="nav__link">通讯</a>
     </nav>
     <button class="nav__toggle" id="navToggle" aria-label="打开菜单">
       <span></span><span></span><span></span>
@@ -58,13 +59,12 @@
             <span id="typewriter"></span><span class="caret">|</span>
           </div>
           <p class="hero__desc reveal">
-            全栈工程师 & 数字创作者，专注于构建沉浸式的 Web 体验、
-            高性能应用与人工智能驱动的产品。我穿梭于代码与星辰之间，
-            把复杂的问题折叠成优雅的解决方案。
+            全栈工程师 & 数字创作者。这片星空是我的游乐场：
+            <span class="hero__tip">移动鼠标吸星 · 快速甩动散射星辰 · 点击放冲击波 · 双击超新星 · 长按黑洞</span>
           </p>
           <div class="hero__actions reveal">
-            <a href="#projects" class="btn btn--primary">
-              <span>查看作品</span>
+            <a href="#game" class="btn btn--primary">
+              <span>🕹 进入游乐场</span>
               <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 4l-1.4 1.4 5.6 5.6H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg>
             </a>
             <a href="#contact" class="btn btn--ghost">
@@ -94,8 +94,8 @@
     <!-- About -->
     <section class="section" id="about">
       <div class="section__head reveal">
-        <p class="section__index">01 / 关于</p>
-        <h2 class="section__title">关于 <span class="grad-text">我</span></h2>
+        <p class="section__index">01 / 星图档案</p>
+        <h2 class="section__title">星图 <span class="grad-text">档案</span></h2>
         <div class="section__line"></div>
       </div>
       <div class="about">
@@ -137,8 +137,8 @@
     <!-- Skills -->
     <section class="section" id="skills">
       <div class="section__head reveal">
-        <p class="section__index">02 / 能力</p>
-        <h2 class="section__title">技术 <span class="grad-text">栈</span></h2>
+        <p class="section__index">02 / 技能矩阵</p>
+        <h2 class="section__title">技能 <span class="grad-text">矩阵</span></h2>
         <div class="section__line"></div>
       </div>
       <div class="skills">
@@ -168,8 +168,8 @@
     <!-- Projects -->
     <section class="section" id="projects">
       <div class="section__head reveal">
-        <p class="section__index">03 / 作品</p>
-        <h2 class="section__title">精选 <span class="grad-text">项目</span></h2>
+        <p class="section__index">03 / 发射记录</p>
+        <h2 class="section__title">发射 <span class="grad-text">记录</span></h2>
         <div class="section__line"></div>
       </div>
       <div class="projects">
@@ -215,11 +215,38 @@
       </div>
     </section>
 
+    <!-- Game -->
+    <section class="section" id="game">
+      <div class="section__head reveal">
+        <p class="section__index">04 / 游乐场</p>
+        <h2 class="section__title">星际 <span class="grad-text">收集者</span></h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="game glass reveal">
+        <div class="game__hud">
+          <span class="game__score">分数 <b id="gameScore">0</b></span>
+          <span class="game__best">最佳 <b id="gameBest">0</b></span>
+          <span class="game__lives" id="gameLives">❤❤❤</span>
+          <button class="game__mute" id="gameMute" aria-label="切换音效">🔊</button>
+        </div>
+        <div class="game__stage">
+          <canvas id="gameCanvas"></canvas>
+          <div class="game__overlay" id="gameOverlay">
+            <div class="game__panel">
+              <h3 id="gameTitle">🕹 星际收集者</h3>
+              <p id="gameText">移动鼠标操控飞船，收集 ✦ 星尘得分<br/>躲避小行星，抓住金色彗星 +50<br/>长按鼠标 = 引擎加速<br/>每 150 分进入更深星域</p>
+              <button class="btn btn--primary" id="gameStart">开始游戏</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact -->
     <section class="section" id="contact">
       <div class="section__head reveal">
-        <p class="section__index">04 / 联系</p>
-        <h2 class="section__title">建立 <span class="grad-text">连接</span></h2>
+        <p class="section__index">05 / 星际通讯</p>
+        <h2 class="section__title">星际 <span class="grad-text">通讯</span></h2>
         <div class="section__line"></div>
       </div>
       <div class="contact glass reveal">
@@ -241,7 +268,7 @@
 
   <footer class="footer">
     <p>© <span id="year"></span> 林星野 · 在星辰之间书写代码</p>
-    <p class="footer__note">Designed & Built with ✦ in the Cosmos</p>
+    <p class="footer__note">甩动鼠标散射星辰 · 长按吸星成黑洞 · 双击超新星 · 键盘 ↑↑↓↓←→←→BA 有彩蛋</p>
   </footer>
 
   <script src="script.js"></script>
